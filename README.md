@@ -1,3 +1,15 @@
+# MI Store Clone
+
+A full-stack clone of the MI Store built with React.js.
+
+## Live Demo
+[Click here to view the live project](https://mi-store-clone-ritwik.netlify.app/)
+
+
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
